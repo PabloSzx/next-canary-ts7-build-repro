@@ -1,10 +1,10 @@
-# Reproduce Next 16.3 preview TypeScript 7 build failure
+# Reproduce latest Next.js canary TypeScript 7 build failure
 
 Minimal reproduction for `next build` failing when `typescript@7.0.2` is installed as `typescript`.
 
 ## Versions
 
-- Next.js: `16.3.0-preview.5`
+- Next.js: `16.3.0-canary.81`
 - TypeScript: `7.0.2`
 - Package manager: Bun
 
